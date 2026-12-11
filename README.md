@@ -6,8 +6,8 @@ An AI skill that works out where a photo was taken with no GPS and no caption. I
 
 ## Add it to Claude
 
-1. Download **`geo-guess.skill`** from this repo.
-2. In Claude, go to **Settings → Capabilities → Skills** and upload it (skills need to be turned on for your plan).
+1. Download **`geo-guess.zip`** from this repo.
+2. In Claude, open **Customize → Skills**, click **+ → Create skill → Upload a skill**, and pick the zip. (Code execution needs to be on in Settings → Capabilities.)
 3. Send Claude a photo and ask "where was this taken?" or "what does this photo give away?"
 
 The skill itself is in [`geo-guess/SKILL.md`](geo-guess/SKILL.md) if you want to read or tweak it.
